@@ -91,6 +91,10 @@ not receive or store). We use them only as totals to improve the game.</p>
 agree and allow notifications in the system does it schedule local notifications on the device itself — at most one a day, for example
 when the challenge of the day is ready or after a few days away. Nothing is sent anywhere for this. You can turn reminders off in the
 game settings or in the system settings at any time, on Android and on iPhone or iPad alike.</p>
+<p>News notifications (Firebase Cloud Messaging): only if you allow notifications, the app gets a Firebase Cloud Messaging
+registration token from Google and subscribes it to topics by interface language (for example "all" and "lang_en"), so that we
+can send occasional news about the game — at most once a week. We do not store the token or a list of players: messages go to
+a topic, not to a person. Turning notifications off in the game or system settings stops them.</p>
 
 <h2>Your choices and rights</h2>
 <ul>
@@ -201,6 +205,10 @@ children. If you believe a child has used the game and data was collected, conta
 и разрешите уведомления в системе, игра сама на устройстве запланирует локальные уведомления — не чаще одного в день, например когда
 готово задание дня или после нескольких дней перерыва. Для этого ничего никуда не отправляется. Напоминания можно выключить в
 настройках игры или в настройках системы в любой момент — и на Android, и на iPhone и iPad.</p>
+<p>Новости (Firebase Cloud Messaging): только если вы разрешили уведомления, приложение получает от Google токен Firebase Cloud
+Messaging и подписывает его на темы по языку интерфейса (например, «all» и «lang_ru»), чтобы мы могли иногда присылать новости об
+игре — не чаще раза в неделю. Мы не храним токен и списки игроков: сообщение уходит в тему, а не конкретному человеку. Выключите
+уведомления в игре или в настройках системы — и сообщения прекратятся.</p>
 <h2>Ваши права</h2>
 <p>Изменить согласие — «Настройки → Настройки конфиденциальности»; удалить локальные данные — удалить игру; удалить данные аналитики — см.
 <a href="#delete-data-ru">«Как удалить свои данные»</a>; удалить данные Play Игр и облачное сохранение — в настройках профиля Play Игр; запросить доступ к данным или задать другой вопрос — написать нам.</p>
