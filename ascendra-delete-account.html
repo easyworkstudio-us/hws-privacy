@@ -73,17 +73,22 @@
 <body>
     <div class="container">
         <h1>Account & Data Deletion</h1>
-        <p class="subtitle">Ascendra (formerly VibeCheck) — Tarot, Dream Book &amp; Horoscope<br>Updated: November 20, 2026</p>
+        <p class="subtitle">Ascendra (formerly VibeCheck) — Tarot, Dream Book &amp; Horoscope<br>Updated: December 29, 2026</p>
 
         <p>We respect your right to control your personal data. You can delete your <span class="highlight">Ascendra</span> account and its associated data at any time; if you use the app without an account, this is possible only in the app (see below). A small set of purchase and anti-abuse records is kept, as listed below.</p>
 
         <h2>How to delete your account</h2>
         <div class="card">
             <ul>
-                <li><strong>In the app (immediate):</strong> open Ascendra → <em>Profile</em> → <em>Delete Account</em> and confirm. Deletion completes within seconds and you are signed out.</li>
+                <li><strong>In the app (immediate):</strong> open Ascendra → <em>Profile</em> → <em>Data and account</em> → <em>Delete account</em> and confirm (in versions earlier than 1.1.77: <em>Profile</em> → <em>Delete Account</em>). Deletion completes within seconds and you are signed out.</li>
                 <li><strong>By email (if you no longer have the app):</strong> write from the email address you used to sign in (Google or Apple) with "Delete my Ascendra account" in the subject line. We verify the request and complete deletion within 30 days, then send a confirmation. We keep a short note with your internal account ID and the deletion date as proof that the request was completed; it is kept for as long as the App is offered.</li>
-                <li><strong>If you use Ascendra without an account:</strong> your data is stored on our servers under an anonymous account that only this installation of the app can open, so we cannot find it from an email request. Delete it in the app (<em>Profile</em> → <em>Delete Account</em>) before you sign in to another account, uninstall the app or clear its data. If you don't, we delete an anonymous account and its data automatically once it has not been used for 12 months (unused credits are kept in the anti-abuse record below).</li>
+                <li><strong>If you use Ascendra without an account:</strong> your data is stored on our servers under an anonymous account that only this installation of the app can open, so we cannot find it from an email request. Delete it in the app (the same way as above) before you sign in to another account, uninstall the app or clear its data. If you don't, we delete an anonymous account and its data automatically once it has not been used for 12 months (unused credits are kept in the anti-abuse record below).</li>
             </ul>
+        </div>
+
+        <h2>How to delete a single entry</h2>
+        <div class="card">
+            <p>From version 1.1.77, you can delete one tarot reading, dream or horoscope without deleting your account: open it from the journal and tap <em>Delete entry</em>. The entry cannot be restored. A technical copy of the AI answer remains in our service records: for tarot readings and dreams it is deleted automatically about 30 days after the reading, for horoscopes it is kept until you delete your account.</p>
         </div>
 
         <div class="card" style="text-align:center;">
@@ -108,7 +113,7 @@
                 <li><strong>Anti-abuse record:</strong> a one-way hash of your email and of your device identifier (only the device one if you used the app without an account), with the dates it was first and last seen, your used free allowance, whether the sign-in bonus and starter credits were already given, which pricing model applied to you, the referral code you applied, any credits from a refunded purchase that could not be taken back, and your unused credits. It prevents starter credits and the free allowance from being granted twice and is kept for as long as Ascendra is offered, with no fixed deletion date. If you sign in again with the same email (or, without an account, start again on the same device), your unused credits are returned.</li>
                 <li><strong>Analytics:</strong> usage events already sent to Firebase Analytics are deleted by Google after their retention period (at most 14 months). Email us to have them deleted sooner.</li>
                 <li><strong>Crash reports:</strong> they are not linked to your account, so we cannot find or delete them by account; Firebase Crashlytics begins deleting them automatically 90 days after they are collected.</li>
-                <li><strong>Data on your device:</strong> deleting your account in the app erases your drafts. The offline copy of your profile and journal, the widget data and your app settings stay on the device until you uninstall the app or clear its data.</li>
+                <li><strong>Data on your device:</strong> deleting your account in the app erases your drafts and, from version 1.1.77, the record of your week. The offline copy of your profile and journal, the widget data and your app settings stay on the device until you uninstall the app or clear its data.</li>
             </ul>
             <p class="warning">Deletion is permanent: reading history and achievements cannot be restored. Deleting your account does not turn unused credits into money; refunds for purchases are handled by the store you bought them in (see our Terms of Service).</p>
         </div>
